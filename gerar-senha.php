@@ -2,9 +2,9 @@
 require_once 'config.php';
 
 // Configure os dados do seu usuário aqui
-$usuario = 'rafael'; 
-$senha_pura = 'ong2026'; // Escolha sua senha
-$nome = 'Rafael Joelson';
+$usuario = 'admin'; 
+$senha_pura = 'admin'; // Escolha sua senha
+$nome = 'Administrador'; // Nome do usuário
 
 $senha_cripto = password_hash($senha_pura, PASSWORD_DEFAULT);
 
